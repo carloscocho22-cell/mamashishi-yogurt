@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamá Shishi | Yogurt Artesanal Premium</title>
+    <meta name="description" content="Descubre el auténtico sabor del yogurt artesanal premium Mamá Shishi. Cremoso, natural, sin conservantes y hecho con amor con frutas seleccionadas.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&family=Satisfy&display=swap" rel="stylesheet">
+    <!-- CSS Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍦</text></svg>">
+</head>
+<body>
+
+    <!-- Header Navigation with Glassmorphism -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <!-- Brand Logo with Subtitle -->
+            <a href="#" class="logo-wrapper">
+                <span class="logo-script">Mamá Shishi</span>
+                <span class="logo-sub">YOGURT ARTESANAL</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#" class="nav-link active">Inicio</a></li>
+                    <li><a href="#productos" class="nav-link">Productos</a></li>
+                    <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                    <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Search Button -->
+                <button class="header-action-btn" aria-label="Buscar">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <!-- User Profile Button -->
+                <button class="header-action-btn" aria-label="Mi Cuenta">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <!-- Shopping Cart Toggle -->
+                <button class="cart-toggle-btn" id="cart-toggle" aria-label="Abrir Carrito">
+                    <svg class="icon-cart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="8" cy="21" r="1"></circle>
+                        <circle cx="19" cy="21" r="1"></circle>
+                        <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button class="menu-hamburger" id="menu-hamburger" aria-label="Abrir Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in">
+                    Yogurt Artesanal <br><span class="highlight-cursive">Premium <span class="dash-heart">— ♡</span></span>
+                </h1>
+                <p class="hero-subtitle animate-fade-in">
+                    Cremoso, natural y delicioso. Descubre el auténtico sabor artesanal con ingredientes frescos y frutas seleccionadas.
+                </p>
+                
+                <div class="hero-buttons animate-fade-in">
+                    <a href="#productos" class="btn btn-primary">
+                        COMPRAR AHORA
+                        <span class="btn-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+
+                <div class="hero-indicators animate-fade-in">
+                    <div class="indicator-item">
+                        <span class="indicator-icon-leaf">🌿</span>
+                        <span class="indicator-text">100% Natural</span>
+                    </div>
+                    <div class="indicator-item">
+                        <span class="indicator-icon-flask">⚗️</span>
+                        <span class="indicator-text">Sin conservantes</span>
+                    </div>
+                    <div class="indicator-item">
+                        <span class="indicator-icon-heart">❤️</span>
+                        <span class="indicator-text">Hecho con amor</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="productos">
+        <div class="container">
+            <div class="section-header text-center">
+                <!-- Leaf Ornaments in Title -->
+                <h2 class="section-title-with-decor">
+                    <svg class="title-decor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#FF4F9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 12h10M4 12c1-2 2-3 4-3M8 12c1 2 2 3 4 3"/>
+                    </svg>
+                    Nuestros Productos
+                    <svg class="title-decor decor-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#FF4F9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12H12M20 12c-1-2-2-3-4-3M16 12c-1 2-2 3-4 3"/>
+                    </svg>
+                </h2>
+                <p class="section-subtitle">Preparados con ingredientes 100% naturales</p>
+            </div>
+
+            <!-- Horizontal Cards Layout -->
+            <div class="products-horizontal-grid">
+                <!-- Product Card 1 -->
+                <div class="product-horizontal-card scroll-reveal" data-id="1">
+                    <div class="card-image-col">
+                        <img src="assets/images/yogurt_fresa.png" alt="Yogurt de Fresa" class="card-bg-image">
+                    </div>
+                    <div class="card-info-col">
+                        <h3 class="product-title-text">Yogurt de Fresa</h3>
+                        <p class="product-description-text">Fresco, cremoso y lleno de sabor natural.</p>
+                        <div class="product-pricing-row">
+                            <span class="product-price-value">S/ 12.90</span>
+                            <button class="btn-add-to-cart btn-buy-cart" data-id="1" data-name="Yogurt de Fresa" data-price="12.90" data-image="assets/images/yogurt_fresa.png">
+                                Comprar
+                                <span class="buy-cart-icon">🛒</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-horizontal-card scroll-reveal" data-id="2">
+                    <div class="card-image-col">
+                        <img src="assets/images/yogurt_arandano.png" alt="Yogurt de Arándano" class="card-bg-image">
+                    </div>
+                    <div class="card-info-col">
+                        <h3 class="product-title-text">Yogurt de Arándano</h3>
+                        <p class="product-description-text">Natural, nutritivo y deliciosamente cremoso.</p>
+                        <div class="product-pricing-row">
+                            <span class="product-price-value">S/ 13.90</span>
+                            <button class="btn-add-to-cart btn-buy-cart" data-id="2" data-name="Yogurt de Arándano" data-price="13.90" data-image="assets/images/yogurt_arandano.png">
+                                Comprar
+                                <span class="buy-cart-icon">🛒</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-horizontal-card scroll-reveal" data-id="3">
+                    <div class="card-image-col">
+                        <img src="assets/images/yogurt_tropical.png" alt="Mix Tropical" class="card-bg-image">
+                    </div>
+                    <div class="card-info-col">
+                        <h3 class="product-title-text">Mix Tropical</h3>
+                        <p class="product-description-text">Una explosión de sabores que te encantará.</p>
+                        <div class="product-pricing-row">
+                            <span class="product-price-value">S/ 14.90</span>
+                            <button class="btn-add-to-cart btn-buy-cart" data-id="3" data-name="Mix Tropical" data-price="14.90" data-image="assets/images/yogurt_tropical.png">
+                                Comprar
+                                <span class="buy-cart-icon">🛒</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section" id="beneficios">
+        <div class="container">
+            <div class="section-header text-center">
+                <!-- Leaf Ornaments in Title -->
+                <h2 class="section-title-with-decor text-pink">
+                    <svg class="title-decor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#7B3FA1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 12h10M4 12c1-2 2-3 4-3M8 12c1 2 2 3 4 3"/>
+                    </svg>
+                    ¿Por qué elegir Mamá Shishi?
+                    <svg class="title-decor decor-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#7B3FA1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12H12M20 12c-1-2-2-3-4-3M16 12c-1 2-2 3-4 3"/>
+                    </svg>
+                </h2>
+            </div>
+
+            <div class="benefits-row-grid">
+                <!-- Benefit Column 1 -->
+                <div class="benefit-row-card scroll-reveal">
+                    <div class="benefit-circle-icon icon-bg-green">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <div class="benefit-card-content">
+                        <h3 class="benefit-row-title">100% Natural</h3>
+                        <p class="benefit-row-desc">Sin conservantes ni colorantes artificiales.</p>
+                    </div>
+                </div>
+
+                <!-- Benefit Column 2 -->
+                <div class="benefit-row-card scroll-reveal">
+                    <div class="benefit-circle-icon icon-bg-purple">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <div class="benefit-card-content">
+                        <h3 class="benefit-row-title">Calidad Garantizada</h3>
+                        <p class="benefit-row-desc">Ingredientes frescos y seleccionados.</p>
+                    </div>
+                </div>
+
+                <!-- Benefit Column 3 -->
+                <div class="benefit-row-card scroll-reveal">
+                    <div class="benefit-circle-icon icon-bg-pink">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <div class="benefit-card-content">
+                        <h3 class="benefit-row-title">Hecho con Amor</h3>
+                        <p class="benefit-row-desc">Elaboramos cada producto de forma artesanal.</p>
+                    </div>
+                </div>
+
+                <!-- Benefit Column 4 -->
+                <div class="benefit-row-card scroll-reveal">
+                    <div class="benefit-circle-icon icon-bg-yellow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    <div class="benefit-card-content">
+                        <h3 class="benefit-row-title">Sabor Único</h3>
+                        <p class="benefit-row-desc">Textura cremosa y sabores irresistibles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonios">
+        <div class="container">
+            <div class="section-header text-center">
+                <!-- Leaf Ornaments in Title -->
+                <h2 class="section-title-with-decor">
+                    <svg class="title-decor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#FF4F9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 12h10M4 12c1-2 2-3 4-3M8 12c1 2 2 3 4 3"/>
+                    </svg>
+                    Clientes Felices
+                    <svg class="title-decor decor-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#FF4F9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12H12M20 12c-1-2-2-3-4-3M16 12c-1 2-2 3-4 3"/>
+                    </svg>
+                </h2>
+            </div>
+
+            <!-- Slideshow Container Layout -->
+            <div class="testimonials-slider-wrapper">
+                <!-- Navigation Left Arrow -->
+                <button class="slider-arrow arrow-left" id="prev-testimonial" aria-label="Anterior testimonio">‹</button>
+
+                <div class="testimonials-slider-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slider-card scroll-reveal active-slide">
+                        <p class="testimonial-card-text">"El mejor yogurt artesanal que he probado, súper cremoso y con sabores increíbles."</p>
+                        <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+                        <div class="testimonial-client-footer">
+                            <img src="assets/images/avatar1.png" alt="María Fernanda" class="client-avatar-img">
+                            <span class="client-avatar-name">María Fernanda</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slider-card scroll-reveal active-slide">
+                        <p class="testimonial-card-text">"Se nota la calidad y el amor en cada detalle. Mi familia lo ama."</p>
+                        <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+                        <div class="testimonial-client-footer">
+                            <img src="assets/images/avatar2.png" alt="Andrea López" class="client-avatar-img">
+                            <span class="client-avatar-name">Andrea López</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slider-card scroll-reveal active-slide">
+                        <p class="testimonial-card-text">"100% recomendado. Natural, delicioso y con una presentación hermosa."</p>
+                        <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+                        <div class="testimonial-client-footer">
+                            <!-- Reusing avatar1 with hue rotate -->
+                            <img src="assets/images/avatar1.png" style="filter: hue-rotate(50deg);" alt="Carlos Ramírez" class="client-avatar-img">
+                            <span class="client-avatar-name">Carlos Ramírez</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Right Arrow -->
+                <button class="slider-arrow arrow-right" id="next-testimonial" aria-label="Siguiente testimonio">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section class="promo-section-v2">
+        <div class="promo-banner-container container">
+            <!-- Yogurt jar decoration on the left -->
+            <div class="promo-bowl-left">
+                <img src="assets/images/yogurt_arandano.png" alt="" class="bowl-decor">
+            </div>
+            
+            <div class="promo-content-v2">
+                <h2 class="promo-title-v2">¡Haz tu pedido hoy!</h2>
+                <p class="promo-subtitle-v2">Disfruta del yogurt artesanal desde la comodidad de tu hogar.</p>
+                <a href="https://wa.me/51987654321?text=Hola%20Mam%C3%A1%20Shishi!%20Quiero%20hacer%20un%20pedido%20de%20yogurt%20artesanal." target="_blank" class="btn btn-whatsapp-v2">
+                    <span class="whatsapp-icon-inline">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.003 5.324 5.328 0 11.859 0c3.161.001 6.136 1.233 8.375 3.474a11.77 11.77 0 0 1 3.473 8.388c-.002 6.533-5.325 11.858-11.857 11.858-2.003-.001-3.974-.512-5.734-1.488L0 24zm6.518-2.617c1.616.958 3.56 1.464 5.281 1.465 5.466 0 9.911-4.444 9.913-9.912.001-2.651-1.031-5.143-2.906-7.019A9.825 9.825 0 0 0 11.858 2.05c-5.468 0-9.913 4.446-9.915 9.915-.001 1.839.486 3.639 1.412 5.22L2.341 21.68l4.234-1.113zM18.06 14.85c-.3-.15-1.774-.875-2.03-.97-.256-.094-.443-.14-.63.14-.187.281-.723.906-.886 1.093-.163.188-.327.21-.627.06-1.566-.783-2.585-1.393-3.618-3.17-.272-.468.272-.435.779-1.446.084-.17.042-.317-.02-.442-.063-.125-.562-1.353-.77-1.852-.2-.486-.403-.42-.562-.426-.143-.006-.307-.007-.47-.007a.9.9 0 0 0-.649.303c-.224.246-.854.834-.854 2.035 0 1.2.875 2.36 1.003 2.528.122.169 1.706 2.604 4.134 3.652.578.25 1.028.399 1.379.51.582.185 1.11.159 1.527.097.465-.07 1.774-.726 2.03-1.407.256-.68.256-1.264.18-1.383-.076-.12-.275-.196-.575-.34z"/>
+                        </svg>
+                    </span>
+                    CONTACTAR POR WHATSAPP
+                </a>
+            </div>
+
+            <!-- Yogurt jar decoration on the right -->
+            <div class="promo-jar-right">
+                <img src="assets/images/yogurt_fresa.png" alt="" class="strawberries-decor">
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-overlay" id="cart-overlay"></div>
+        <div class="cart-drawer-content">
+            <div class="cart-header">
+                <h3>Tu Pedido</h3>
+                <button class="cart-close-btn" id="cart-close" aria-label="Cerrar Carrito">✕</button>
+            </div>
+            
+            <div class="cart-body" id="cart-body">
+                <!-- Empty Cart State -->
+                <div class="cart-empty" id="cart-empty">
+                    <svg class="icon-empty-cart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="8" cy="21" r="1"></circle>
+                        <circle cx="19" cy="21" r="1"></circle>
+                        <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+                    </svg>
+                    <p>Aún no has agregado yogures a tu carrito.</p>
+                    <a href="#productos" class="btn btn-primary-sm btn-shop-now">Ver Productos</a>
+                </div>
+
+                <!-- Cart Items Container -->
+                <div class="cart-items-list" id="cart-items-list">
+                    <!-- Dynamic Cart Items go here -->
+                </div>
+            </div>
+
+            <div class="cart-footer" id="cart-footer">
+                <div class="cart-summary-line">
+                    <span>Subtotal:</span>
+                    <span class="cart-subtotal-val" id="cart-subtotal">S/ 0.00</span>
+                </div>
+                <div class="cart-summary-line shipping-line">
+                    <span>Envío:</span>
+                    <span class="shipping-val">¡Gratis!</span>
+                </div>
+                <div class="cart-total-divider"></div>
+                <div class="cart-summary-line total-line">
+                    <span>Total estimado:</span>
+                    <span class="cart-total-val" id="cart-total-final">S/ 0.00</span>
+                </div>
+                
+                <!-- Action Buttons -->
+                <div class="cart-actions-group">
+                    <button class="btn btn-primary btn-checkout" id="btn-checkout">Confirmar Pedido por WhatsApp</button>
+                    <button class="btn btn-text-link btn-clear-cart" id="btn-clear-cart">Vaciar Carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="main-footer" id="contacto">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <div class="footer-logo-wrapper">
+                    <span class="footer-logo-script">Mamá Shishi</span>
+                    <span class="footer-logo-sub">YOGURT ARTESANAL</span>
+                </div>
+                <p class="footer-desc">Yogurt artesanal, natural y delicioso. Hecho con amor para ti.</p>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Enlaces</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contacto</h4>
+                <ul class="contact-info-list">
+                    <li>
+                        <span class="contact-icon">📞</span>
+                        <a href="tel:+51987654321" class="contact-text">+51 987 654 321</a>
+                    </li>
+                    <li>
+                        <span class="contact-icon">✉️</span>
+                        <a href="mailto:hola@mamashishi.com" class="contact-text">hola@mamashishi.com</a>
+                    </li>
+                    <li>
+                        <span class="contact-icon">📸</span>
+                        <a href="https://instagram.com/mamashishiyogurt" target="_blank" class="contact-text">@mamashishiyogurt</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col follow-col">
+                <h4 class="footer-title">Síguenos</h4>
+                <div class="footer-socials">
+                    <a href="https://instagram.com/mamashishiyogurt" target="_blank" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                    </a>
+                    <a href="https://facebook.com/mamashishi" target="_blank" class="social-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                    </a>
+                    <a href="https://tiktok.com/@mamashishiyogurt" target="_blank" class="social-link" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.17-2.86-.74-3.95-1.72-.1.65-.06 1.32-.06 1.98 0 2.01-.25 4.09-1.37 5.75-1.39 2.16-3.88 3.55-6.49 3.65-2.91.19-5.91-1.29-7.3-3.89-1.52-2.73-1.27-6.38.74-8.86 1.43-1.84 3.73-2.92 6.07-2.92.1 0 .2 0 .3 0v4.11c-1.12.01-2.29.54-2.94 1.47-.78 1.05-.72 2.6.21 3.53.89.91 2.37 1.05 3.39.31.83-.56 1.25-1.54 1.26-2.52.01-2.96.01-5.93.02-8.89.01-.76.01-1.52.01-2.28z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copyright">© 2026 Mamá Shishi. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
